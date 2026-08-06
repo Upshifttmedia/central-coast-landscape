@@ -112,6 +112,31 @@ export default function AboutPage() {
                 maintain landscapes — we cultivate them, shape them, and watch them thrive.
               </p>
             </div>
+
+            {/* Historic photo */}
+            <div className="mt-14 relative rounded-xl overflow-hidden" style={{ height: "480px" }}>
+              <Image
+                src="/CCLM-since-1982.jpg"
+                alt="Central Coast Landscape and Maintenance — Est. 1982"
+                fill
+                className="object-cover object-center"
+                sizes="(max-width: 768px) 100vw, 896px"
+              />
+              <div className="absolute bottom-0 left-0 right-0 bg-[#2C3E50]/75 px-8 py-5">
+                <p
+                  className="text-[#D4A843] text-xs tracking-[0.3em] uppercase mb-1"
+                  style={{ fontFamily: "Outfit, sans-serif" }}
+                >
+                  Est. 1982
+                </p>
+                <p
+                  className="text-white text-sm"
+                  style={{ fontFamily: "Outfit, sans-serif" }}
+                >
+                  Central Coast Landscape &amp; Maintenance · Santa Cruz County
+                </p>
+              </div>
+            </div>
           </SectionWrapper>
         </div>
       </section>

@@ -65,7 +65,7 @@ export default function HomePage() {
         {/* Parallax Image */}
         <motion.div className="absolute inset-0" style={{ y }}>
           <Image
-            src="/coastal-estate-1.jpg"
+            src="/coastal-santa-cruz.jpg"
             alt="Central Coast landscape aerial view"
             fill
             priority
